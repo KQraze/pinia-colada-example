@@ -1,0 +1,1 @@
+# Pinia Colada usage example in Vue 3
